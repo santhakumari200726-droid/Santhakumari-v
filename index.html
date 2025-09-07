@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>V. Santhakumari - Portfolio</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #3a7bd5, #ff5ac3);
+  color: #fff;
+}
+header {
+  background: rgba(0,0,0,0.7);
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+nav {
+  margin-top: 10px;
+}
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: yellow;
+}
+section {
+  display: none;
+  padding: 50px 20px;
+  min-height: 90vh;
+  text-align: center;
+  animation: fadeIn 0.8s;
+}
+section.active {
+  display: block;
+}
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+.certificates img {
+  width: 300px;
+  margin: 15px;
+  border: 3px solid #fff;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.certificates img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  margin: 20px auto;
+  object-fit: cover;
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: 20px auto;
+  gap: 10px;
+}
+.contact-form input, .contact-form textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+.contact-form button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: yellow;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact-form button:hover {
+  background: orange;
+}
+footer {
+  text-align: center;
+  padding: 15px;
+  background: rgba(0,0,0,0.7);
+  margin-top: 20px;
+}
+footer a {
+  color: yellow;
+  text-decoration: none;
+}
+footer a:hover {
+  color: orange;
+}
+/* Skills bar styles */
+.skill-bar {
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  margin: 15px auto;
+  width: 80%;
+  height: 25px;
+  overflow: hidden;
+}
+.skill-fill {
+  height: 100%;
+  width: 0;
+  background: yellow;
+  border-radius: 10px;
+  transition: width 1.5s ease-in-out;
+}
+.skill-label {
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 16px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>V. Santhakumari</h1>
+  <nav>
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('about')">About</a>
+    <a href="#" onclick="showPage('skills')">Skills</a>
+    <a href="#" onclick="showPage('certificates')">Certificates</a>
+    <a href="#" onclick="showPage('contact')">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="active">
+  <img src="profile.jpg" alt="Santhakumari" class="profile-pic">
+  <h2>Welcome to My Portfolio</h2>
+  <p>Hi, I'm <b>V. Santhakumari</b>, studying <b>BCA 2nd year</b> at Arcot Sri Mahalakshmi Women's College, Villapakkam.</p>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a passionate student currently pursuing BCA 2nd year. I enjoy learning new technologies and improving my skills in computer science.</p>
+  <p><b>Hobbies:</b> Reading and Listening to Music 🎶📚</p>
+</section>
+
+<section id="skills">
+  <h2>My Skills</h2>
+  <div>
+    <div class="skill-label">Typing English - Junior</div>
+    <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+  </div>
+  <div>
+    <div class="skill-label">Typing English - Senior</div>
+    <div class="skill-bar"><div class="skill-fill" data-width="70%"></div></div>
+  </div>
+  <div>
+    <div class="skill-label">Diploma in Computer Applications (DCA)</div>
+    <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+  </div>
+</section>
+
+<section id="certificates" class="certificates">
+  <h2>Certificates</h2>
+  <p>Here are some of my achievements:</p>
+  <img src="certificate10.jpg" alt="10th Marksheet">
+  <img src="certificate_typing.jpg" alt="Typewriting Certificate">
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <div class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="4" required></textarea>
+    <button type="submit">Send Message</button>
+  </div>
+  <p>Email: <a href="mailto:santhakumari200726@gmail.com">santhakumari200726@gmail.com</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/" target="_blank">Visit Profile</a></p>
+  <p>Phone: +91 9876543210</p>
+</section>
+
+<footer>
+  <p>© 2025 V. Santhakumari | Portfolio Website | Instagram: <a href="https://instagram.com/your_insta" target="_blank">@your_insta</a></p>
+</footer>
+
+<script>
+function showPage(pageId) {
+  document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+  document.getElementById(pageId).classList.add("active");
+}
+
+// Animate skills bars when section becomes active
+const skillFills = document.querySelectorAll('.skill-fill');
+function animateSkills() {
+  skillFills.forEach(bar => {
+    const width = bar.getAttribute('data-width');
+    bar.style.width = width;
+  });
+}
+document.querySelectorAll('nav a').forEach(link => {
+  link.addEventListener('click', () => {
+    if(link.textContent === 'Skills') {
+      setTimeout(animateSkills, 200); // delay to ensure section is visible
+    }
+  });
+});
+</script>
+
+</body>
+</html>
